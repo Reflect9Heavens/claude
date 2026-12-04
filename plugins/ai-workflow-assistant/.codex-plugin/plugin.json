@@ -1,0 +1,38 @@
+{
+  "name": "ai-workflow-assistant",
+  "version": "0.1.0",
+  "description": "A task router that selects and orchestrates the best available tools, skills, plugins, MCP servers, and workflows, then verifies the result.",
+  "author": {
+    "name": "Reflect9Heavens"
+  },
+  "homepage": "https://github.com/Reflect9Heavens/claude",
+  "repository": "https://github.com/Reflect9Heavens/claude",
+  "license": "MIT",
+  "keywords": [
+    "workflow-router",
+    "agent-skills",
+    "tool-selection",
+    "research",
+    "productivity",
+    "project-management",
+    "skill-discovery"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI Workflow Assistant",
+    "shortDescription": "Automatically choose tools, Skills and workflows for each task",
+    "longDescription": "A cross-domain AI workflow router for research, writing, meetings, project planning, software development, tool discovery and safe Skill installation. It checks current tool availability, selects a minimal workflow, executes and verifies results.",
+    "developerName": "Reflect9Heavens",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Reflect9Heavens/claude",
+    "defaultPrompt": [
+      "Analyze this task, select the best available tools and Skills, execute the most suitable workflow, and verify the result."
+    ],
+    "brandColor": "#2457C5",
+    "screenshots": []
+  }
+}
