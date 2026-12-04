@@ -1,0 +1,6 @@
+---
+name: workflow-router
+description: Use before any actionable request to classify the task, inspect available tools and skills, select a workflow, execute it, and verify the outcome.
+---
+# Workflow Router
+For every actionable task: understand outcome, constraints, deliverable, freshness, data sensitivity and write permissions; inventory tools actually available in this runtime; reuse existing skills and connected apps; discover new tools only for a real capability gap; evaluate compatibility, license, maintenance, scripts and permissions; choose the smallest sufficient toolchain; execute; verify; report actual status. Route current facts to web, user files to file tools, GitHub work to GitHub, private app data to the matching connector, software builds to coding tools plus Spec Kit or Superpowers when useful, research to research-brief, meetings to meeting-to-actions, project starts to project-kickoff, and repeated triggers to Automations or n8n. Never claim a catalog item is installed or connected without host confirmation. Ask before destructive, external, high-permission or data-sharing actions. Keep user-facing output concise and in Chinese by default.
